@@ -1,6 +1,7 @@
 .PHONY: build run wait test clean
 
 test: wait
+	chmod +x test_cases.sh
 	./test_cases.sh
 	
 
